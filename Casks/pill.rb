@@ -1,6 +1,6 @@
 cask "pill" do
-  version "2.0.0"
-  sha256 "e17e86a9f2d3e5a1b36bb07a0761441479585442826688687262bcfa355aad61"
+  version "2.1.0"
+  sha256 "28228495ad36450e546358f5165f724237fd1c5acea756eafc63e0569660bc0b"
 
   url "https://github.com/fahadimran7/homebrew-tap/releases/download/v#{version}/Pill-#{version}.dmg",
       verified: "github.com/fahadimran7/homebrew-tap/"
@@ -13,6 +13,7 @@ cask "pill" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Pill.app"
