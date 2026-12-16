@@ -1,6 +1,6 @@
 cask "pill" do
-  version "2.2.0"
-  sha256 "1c66b74e0e51e0a85e421eabf4dd38a798ee3c964f0e70dc021ae3f912cc7049"
+  version "2.2.1"
+  sha256 "e642118443ca16dc1254518b738019ae2c4732405334bad95954c902dff6b43c"
 
   url "https://github.com/fahadimran7/homebrew-tap/releases/download/v#{version}/Pill-#{version}.dmg",
       verified: "github.com/fahadimran7/homebrew-tap/"
